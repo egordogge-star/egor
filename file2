@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travaille en Boulangerie à Paris</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --main: #c49a6c;
+      --dark: #2f2a25;
+      --light: #f8f5f2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.7;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      background:
+        linear-gradient(rgba(47,42,37,0.55), rgba(47,42,37,0.55)),
+        url('https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .hero a {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 28px;
+      background: var(--main);
+      color: white;
+      text-decoration: none;
+      border-radius: 40px;
+      font-weight: 500;
+    }
+
+    /* SECTIONS */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4em;
+      margin-bottom: 10px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--main);
+    }
+
+    /* IMAGE SECTION */
+    .image-block {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .image-block img {
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    /* CTA */
+    .cta {
+      background:
+        linear-gradient(rgba(196,154,108,0.9), rgba(196,154,108,0.9)),
+        url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .cta h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    .cta p {
+      font-size: 1.2em;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 16px 32px;
+      background: white;
+      color: var(--main);
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #1f1c18;
+      color: #aaa;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 800px) {
+      .hero h1 { font-size: 2.2em; }
+      .image-block { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>🥐 Travaille dans une Boulangerie à Paris</h1>
+    <p>Un travail stable. Une équipe humaine. Une vraie vie à Paris.
+       Rejoins une boulangerie artisanale où ton travail compte vraiment.</p>
+    <a href="#contact">Postuler maintenant</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section>
+  <div class="section-title">
+    <h2>Notre boulangerie</h2>
+    <p>Simple. Honnête. Parisienne.</p>
+  </div>
+
+  <div class="image-block">
+    <div>
+      <p>Nous sommes une <strong>boulangerie artisanale à Paris</strong>.</p>
+      <p>Chaque matin, nous préparons du pain frais, des baguettes croustillantes et des croissants dorés.</p>
+      <p>Ici, le respect est important. Nous travaillons calmement, ensemble, avec fierté.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=1200&q=80" alt="Boulangerie parisienne">
+  </div>
+</section>
+
+<!-- JOB -->
+<section>
+  <div class="section-title">
+    <h2>Le travail</h2>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Vendeur / Vendeuse</h3>
+      <p>Accueil des clients, vente du pain et bonne ambiance dans la boutique.</p>
+    </div>
+    <div class="card">
+      <h3>Aide-boulanger</h3>
+      <p>Aide à la préparation, organisation et soutien de l’équipe.</p>
+    </div>
+    <div class="card">
+      <h3>Conditions</h3>
+      <p>35h par semaine, contrat légal, salaire payé à temps.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROFILE -->
+<section>
+  <div class="section-title">
+    <h2>Ton profil</h2>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Motivation</h3>
+      <p>Pas besoin d’expérience. Nous formons sur place.</p>
+    </div>
+    <div class="card">
+      <h3>Langue</h3>
+      <p>Un peu de français suffit (A2–B1).</p>
+    </div>
+    <div class="card">
+      <h3>Ouverture</h3>
+      <p>Étudiants et étrangers bienvenus.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta" id="contact">
+  <h2>Ta nouvelle vie à Paris commence ici</h2>
+  <p>Écris-nous aujourd’hui. Un simple message peut changer ta vie.</p>
+  <a href="mailto:boulangerie.paris@email.fr">Contactez-nous</a>
+  <p style="margin-top:20px;">📞 06 00 00 00 00</p>
+</div>
+
+<footer>
+  © 2025 Boulangerie Paris • Travail • Respect • Dignité
+</footer>
+
+</body>
+</html>
